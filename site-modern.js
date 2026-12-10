@@ -22,6 +22,15 @@
         if (label === "Contact") link.classList.add("dt-nav-secondary");
       });
 
+      if (!menu.querySelector(".dt-human-ai-link")) {
+        const ai = document.createElement("a");
+        ai.href = "/human-ai/";
+        ai.className = "dt-human-ai-link";
+        ai.textContent = "Human + AI";
+        const serviceLink = Array.from(menu.querySelectorAll("a")).find(link => link.textContent.trim() === "Services");
+        if (serviceLink) serviceLink.after(ai); else menu.appendChild(ai);
+      }
+
       if (!menu.querySelector(".dt-project-cta")) {
         menu.appendChild(projectLink("Discuss Your Project", "dt-project-cta"));
       }
@@ -97,6 +106,7 @@
       list.dataset.modernized = "true";
       list.innerHTML = `
         <li><a href="https://www.detleng.com/">DeTLeng</a></li>
+        <li><a href="/human-ai/">Human + AI Solutions</a></li>
         <li><a href="https://network.detleng.com/" target="_blank" rel="noopener">DeTLeng Network</a></li>
         <li><a href="https://lfds.detleng.com/" target="_blank" rel="noopener">LFDS</a></li>
         <li><a href="https://automation.detleng.com/" target="_blank" rel="noopener">Automation</a></li>

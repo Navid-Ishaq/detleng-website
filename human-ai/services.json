@@ -1,0 +1,340 @@
+{
+  "brand": "DeTLeng",
+  "headline": "Artificial intelligence. Human collaboration. Real results.",
+  "positioning": "Human-led, AI-assisted solutions for practical business problems.",
+  "status_note": "Services are available for discovery and scoped pilots; individual capabilities, production readiness, price and delivery are confirmed after assessment. Portfolio evidence is self-published and not an independent certification.",
+  "contact": "info@detleng.com",
+  "portfolio": "https://portfolio.detleng.com/",
+  "services": [
+    {
+      "id": "chat",
+      "number": "01",
+      "name": "AI Chat & Assistants",
+      "short": "Chat",
+      "icon": "◉",
+      "tagline": "Turn questions into useful conversations.",
+      "outcome": "Make accurate, consistent information easier to access for customers and teams.",
+      "skills": [
+        "Conversation design",
+        "Context engineering",
+        "Multilingual responses",
+        "Knowledge-grounded answers",
+        "Escalation & fallback",
+        "Conversation testing"
+      ],
+      "offers": [
+        "Website assistant",
+        "Internal help desk",
+        "Multilingual customer support"
+      ],
+      "deliverables": [
+        "Configured assistant and conversation flows",
+        "Approved knowledge sources and fallback rules",
+        "Test scenarios, handover and usage guide"
+      ],
+      "evidence": [
+        [
+          "AL-NOOR AI Enquiry",
+          "https://portfolio.detleng.com/case-studies/ai-enquiry.html",
+          "Portfolio case study"
+        ]
+      ],
+      "checks": [
+        "Confirm approved knowledge and response boundaries",
+        "Test unsupported questions and escalation"
+      ],
+      "level": "Project evidence",
+      "color": "#48e2be"
+    },
+    {
+      "id": "agents",
+      "number": "02",
+      "name": "AI Agents & Copilots",
+      "short": "Agents",
+      "icon": "✳",
+      "tagline": "Give AI a purpose, tools and boundaries.",
+      "outcome": "Reduce repetitive investigation and preparation while keeping people in control.",
+      "skills": [
+        "Task decomposition",
+        "Tool calling",
+        "Agent instructions",
+        "Structured outputs",
+        "Human approval",
+        "Evaluation & observability"
+      ],
+      "offers": [
+        "Data analyst copilot",
+        "Research assistant",
+        "Document review assistant"
+      ],
+      "deliverables": [
+        "Task-specific agent prototype",
+        "Tool permissions and approval points",
+        "Evaluation cases and operating guide"
+      ],
+      "evidence": [
+        [
+          "ExcelFlow AI",
+          "https://excelflowai.detleng.com/",
+          "Published project"
+        ],
+        [
+          "Conversational BI",
+          "https://github.com/Navid-Ishaq/detleng-bigquery-mcp",
+          "Prototype source"
+        ]
+      ],
+      "checks": [
+        "Validate tool permissions and failure recovery",
+        "Test outputs on representative tasks"
+      ],
+      "level": "Project / prototype evidence",
+      "color": "#8cbaff"
+    },
+    {
+      "id": "api",
+      "number": "03",
+      "name": "AI APIs & Custom Applications",
+      "short": "API",
+      "icon": "⌘",
+      "tagline": "Connect intelligence to real software.",
+      "outcome": "Bring AI into an existing product or build a focused application around a business need.",
+      "skills": [
+        "API design & integration",
+        "Structured JSON outputs",
+        "MCP tool interfaces",
+        "Backend orchestration",
+        "Error handling",
+        "Authentication & deployment"
+      ],
+      "offers": [
+        "AI-powered web application",
+        "Model API integration",
+        "Custom MCP tool"
+      ],
+      "deliverables": [
+        "Scoped application or integration",
+        "Interface documentation and configuration",
+        "Acceptance tests and deployment instructions"
+      ],
+      "evidence": [
+        [
+          "Conversational BI / MCP",
+          "https://github.com/Navid-Ishaq/detleng-bigquery-mcp",
+          "Prototype source"
+        ],
+        [
+          "Automation Desk",
+          "https://github.com/Navid-Ishaq/automation-detleng",
+          "Project source"
+        ]
+      ],
+      "checks": [
+        "Confirm API quotas, authentication and hosting",
+        "Review secrets handling and error paths"
+      ],
+      "level": "Project / prototype evidence",
+      "color": "#b4a1ff"
+    },
+    {
+      "id": "integrations",
+      "number": "04",
+      "name": "Business & Data Integrations",
+      "short": "Integrations",
+      "icon": "⟷",
+      "tagline": "Make disconnected systems work together.",
+      "outcome": "Move information between approved tools without unnecessary re-entry.",
+      "skills": [
+        "REST APIs & webhooks",
+        "Spreadsheet ingestion",
+        "Database connectivity",
+        "Data mapping",
+        "Permission boundaries",
+        "Integration testing"
+      ],
+      "offers": [
+        "Spreadsheet-to-application bridge",
+        "Database integration",
+        "Email and CRM integration pilot"
+      ],
+      "deliverables": [
+        "Source-to-target data map",
+        "Configured integration and validation rules",
+        "Failure handling and handover guide"
+      ],
+      "evidence": [
+        [
+          "AL-NOOR classroom",
+          "https://portfolio.detleng.com/case-studies/classroom.html",
+          "Portfolio case study"
+        ],
+        [
+          "Send Message",
+          "https://sendmessage.detleng.com/",
+          "Manual-send preparation tool"
+        ],
+        [
+          "Business Flow",
+          "https://businessflow.detleng.com/",
+          "Published project"
+        ]
+      ],
+      "checks": [
+        "Check supported connectors and user consent",
+        "Test field mapping and duplicate handling"
+      ],
+      "level": "Project evidence",
+      "color": "#6ee7d9"
+    },
+    {
+      "id": "workflows",
+      "number": "05",
+      "name": "Workflows & Automation",
+      "short": "Workflows",
+      "icon": "↳",
+      "tagline": "Replace repetitive steps with reliable flows.",
+      "outcome": "Create repeatable processes with transparent decisions and human review where needed.",
+      "skills": [
+        "Process discovery",
+        "Trigger and action design",
+        "Conditional logic",
+        "Data transformation",
+        "Approval gates",
+        "Monitoring & retry design"
+      ],
+      "offers": [
+        "Enquiry intake and routing",
+        "Reporting workflow",
+        "Document handling workflow"
+      ],
+      "deliverables": [
+        "Current and proposed process map",
+        "Configured workflow and exception handling",
+        "Test run, documentation and support scope"
+      ],
+      "evidence": [
+        [
+          "Automation Desk",
+          "https://automation.detleng.com/",
+          "Published project"
+        ],
+        [
+          "Business Flow",
+          "https://businessflow.detleng.com/",
+          "Published project"
+        ],
+        [
+          "n8n Learning",
+          "https://n8n.detleng.com/",
+          "Learning and simulation"
+        ]
+      ],
+      "checks": [
+        "Agree success criteria and exception path",
+        "Test real inputs and review operational ownership"
+      ],
+      "level": "Project / learning evidence",
+      "color": "#f4bf72"
+    },
+    {
+      "id": "library",
+      "number": "06",
+      "name": "Knowledge & Document Systems",
+      "short": "Library",
+      "icon": "▤",
+      "tagline": "Make business knowledge findable and reusable.",
+      "outcome": "Organize trusted information so people and AI can find the right material.",
+      "skills": [
+        "Document taxonomy",
+        "Metadata & source mapping",
+        "Knowledge base design",
+        "Retrieval / RAG design",
+        "Access control",
+        "Source quality review"
+      ],
+      "offers": [
+        "Document organization",
+        "Internal knowledge hub",
+        "Grounded knowledge assistant pilot"
+      ],
+      "deliverables": [
+        "Organized information structure",
+        "Source and access policy",
+        "Retrieval test cases and maintenance guide"
+      ],
+      "evidence": [
+        [
+          "Arrange My Files AI",
+          "https://arrangemyfilesai.detleng.com/",
+          "Published project"
+        ],
+        [
+          "AL-NOOR AI Enquiry",
+          "https://portfolio.detleng.com/case-studies/ai-enquiry.html",
+          "Portfolio case study"
+        ]
+      ],
+      "checks": [
+        "Confirm document rights and access rules",
+        "Evaluate retrieval quality before claiming accuracy"
+      ],
+      "level": "Project evidence; RAG scoped separately",
+      "color": "#f0a6d8"
+    },
+    {
+      "id": "skills",
+      "number": "07",
+      "name": "Reusable AI Skills & Instructions",
+      "short": "Skills",
+      "icon": "✦",
+      "tagline": "Turn expertise into reusable instructions.",
+      "outcome": "Give teams repeatable ways to use AI with clear procedures, examples and quality rules.",
+      "skills": [
+        "Prompt architecture",
+        "SKILL.md authoring",
+        "Instruction hierarchy",
+        "Examples & output schemas",
+        "Quality rubrics",
+        "Versioning and maintenance"
+      ],
+      "offers": [
+        "Role-specific AI skill pack",
+        "Prompt and procedure library",
+        "Custom AI training & enablement"
+      ],
+      "deliverables": [
+        "Reusable instruction files and examples",
+        "Usage guide and quality rubric",
+        "Evaluation scenarios and revision process"
+      ],
+      "evidence": [
+        [
+          "AI Associate by DeTLeng",
+          "https://www.aiassociate.detleng.com/",
+          "Curriculum and interactive lesson"
+        ],
+        [
+          "Customer Service Learning",
+          "https://customerservice.detleng.com/",
+          "Learning design evidence"
+        ]
+      ],
+      "checks": [
+        "Validate target platform skill compatibility",
+        "Test instruction adherence and edge cases"
+      ],
+      "level": "Learning / instruction design evidence",
+      "color": "#d9ef89"
+    }
+  ],
+  "assessment": {
+    "purpose": "Self-assessment and client discovery, not independent certification",
+    "dimensions": [
+      "Business need",
+      "Available data",
+      "Integration access",
+      "Risk & approval",
+      "Acceptance criteria"
+    ]
+  }
+}

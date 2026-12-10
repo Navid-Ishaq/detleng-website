@@ -1,0 +1,23 @@
+/* V4: shared enquiry styles and theme toggle. Existing bright.css stays unchanged. */
+:root[data-theme=dark]{color-scheme:dark}
+:root[data-theme=light]{color-scheme:light}
+.dt-header-actions{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.dt-header-actions .btn{white-space:nowrap}
+.dt-theme-toggle{min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap;border:1px solid var(--line);border-radius:9px;padding:8px 12px;color:var(--fg);background:var(--panel);font-weight:700;font-size:13px;cursor:pointer}
+.dt-theme-toggle:hover{border-color:var(--accent);color:var(--accent)}
+.dt-theme-toggle svg{width:20px;height:20px;flex-shrink:0;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.dt-theme-toggle .dt-moon{display:none}
+:root[data-theme=light] .dt-theme-toggle .dt-sun{display:none}
+:root[data-theme=light] .dt-theme-toggle .dt-moon{display:block}
+.dt-direct-form .dt-contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.dt-direct-form .dt-contact-grid .field{min-width:0}.dt-direct-form .dt-submit{width:100%;margin-top:12px;min-height:50px}.dt-direct-form .dt-help{font-size:12px;color:#4e6870}.dt-direct-form .dt-honeypot{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}.dt-direct-form .dt-submit-status{display:none;padding:14px;border:1px solid #b8d9cb;border-radius:10px;background:#edf8f3;color:#174e43;margin:12px 0;white-space:pre-wrap;overflow-wrap:anywhere}.dt-direct-form .dt-submit-status:not(:empty){display:block}.dt-direct-form .dt-submit-status[data-state=error]{background:#fff3ec;color:#893b22;border-color:#ecc8b7}.dt-direct-form .dt-privacy{font-size:12px;color:#4e6870}.dt-direct-form .dt-privacy a{color:#08715c}.dt-direct-form .dt-required{font-size:12px;color:#4e6870}.dt-direct-form .dt-connection{padding:10px 12px;border-radius:9px;background:#e7f5ef;color:#26564a;font-size:12px}.dt-direct-form .dt-form-separator{border:0;border-top:1px solid #d6e5e0;margin:20px 0}.dt-direct-form .dt-optional-actions{margin:12px 0}.dt-direct-form #email{display:none}.dt-direct-form #problem{min-height:112px}.dt-direct-form input:disabled,.dt-direct-form textarea:disabled,.dt-direct-form select:disabled{opacity:.7}.dt-direct-form #dt-send[disabled]{opacity:.6;cursor:not-allowed}.dt-direct-form #dt-fallback{font-size:12px}.dt-direct-form .dt-source{font-size:11px;color:#426861}.dt-direct-form .dt-contact-grid input{width:100%}.dt-direct-form .dt-error-field{border-color:#b95b38!important}
+
+:root[data-theme=dark] .dt-direct-form .dt-help,:root[data-theme=dark] .dt-direct-form .dt-privacy,:root[data-theme=dark] .dt-direct-form .dt-required,:root[data-theme=dark] .dt-direct-form .dt-source{color:var(--muted)}
+:root[data-theme=dark] .dt-direct-form .dt-privacy a{color:var(--accent)}
+:root[data-theme=dark] .dt-direct-form .dt-connection{background:#193a35;color:#d4f4e5}
+:root[data-theme=dark] .dt-direct-form .dt-form-separator{border-color:var(--line)}
+:root[data-theme=dark] .dt-direct-form .dt-submit-status{background:#163b34;border-color:#528d77;color:#d8f8e9}
+:root[data-theme=dark] .dt-direct-form .dt-submit-status[data-state=error]{background:#452820;border-color:#b56e56;color:#ffe1d3}
+:root[data-theme=dark] .field input::placeholder,:root[data-theme=dark] .field textarea::placeholder,:root[data-theme=dark] .search::placeholder{color:#a1b5bc;opacity:1}
+@media(max-width:1120px){.top nav{flex-wrap:wrap;gap:8px;padding-top:9px;padding-bottom:9px}.top .navlinks{order:3;flex:0 0 100%;justify-content:center;flex-wrap:wrap}.top .navlinks a:nth-child(3){display:inline}}
+@media(max-width:620px){.top .navlinks{display:none}.top nav{min-height:64px}.dt-header-actions{gap:6px;flex-wrap:wrap;justify-content:flex-end}.dt-header-actions .btn,.dt-theme-toggle{font-size:12px;padding:8px;min-height:44px}.brand{gap:6px}.brand small{font-size:9px}.dt-direct-form .dt-contact-grid{grid-template-columns:1fr;gap:0}.hero h1{font-size:clamp(38px,10vw,46px)}}
+@media(max-width:380px){.dt-header-actions{flex:1 1 100%;justify-content:space-between}.top nav{justify-content:center}}
